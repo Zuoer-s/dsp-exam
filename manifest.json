@@ -1,0 +1,17 @@
+{
+  "name": "DSP 刷题宝典 · 数字信号处理",
+  "short_name": "DSP刷题宝典",
+  "description": "数字信号处理全题库刷题系统（236题完整版），支持顺序/章节/随机练习、模拟考试与错题本。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
